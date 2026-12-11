@@ -1,0 +1,79 @@
+[
+  {
+    "key": "arch",
+    "name": "架构与编排",
+    "en": "ARCHITECTURE",
+    "desc": "边界、端口、契约、装配，以及那些听起来像建筑学的词。",
+    "icon": "Blocks"
+  },
+  {
+    "key": "stability",
+    "name": "稳定性与故障",
+    "en": "RELIABILITY",
+    "desc": "故障域、演练、恢复，事故复盘里最常被拿出来说的那批词。",
+    "icon": "ShieldAlert"
+  },
+  {
+    "key": "contract",
+    "name": "契约与版本",
+    "en": "CONTRACT",
+    "desc": "基线、兼容、门禁，接口变更时的共同语言。",
+    "icon": "FileSignature"
+  },
+  {
+    "key": "test",
+    "name": "测试与证据",
+    "en": "QUALITY",
+    "desc": "夹具、断言、回归、证据链，以及“到底测了没有”。",
+    "icon": "FlaskConical"
+  },
+  {
+    "key": "trace",
+    "name": "链路与流量",
+    "en": "TRAFFIC",
+    "desc": "染色、泳道、重放、双源，请求走过的那条路。",
+    "icon": "GitBranch"
+  },
+  {
+    "key": "boundary",
+    "name": "落地与隔离",
+    "en": "ISOLATION",
+    "desc": "隔离、冻结、护栏、收口，把风险关进盒子里。",
+    "icon": "Boxes"
+  },
+  {
+    "key": "idem",
+    "name": "幂等与状态",
+    "en": "CONSISTENCY",
+    "desc": "重放、去重、补偿、一致性，重复执行也不出事。",
+    "icon": "Repeat2"
+  },
+  {
+    "key": "data",
+    "name": "数据与合规",
+    "en": "DATA",
+    "desc": "对账、血缘、脱敏、审计，数据流过的每个环节。",
+    "icon": "Database"
+  },
+  {
+    "key": "release",
+    "name": "发布与变更",
+    "en": "DELIVERY",
+    "desc": "灰度、封板、放量、复盘，上线前后的那套流程。",
+    "icon": "Rocket"
+  },
+  {
+    "key": "observe",
+    "name": "可观测与性能",
+    "en": "OBSERVABILITY",
+    "desc": "指标、长尾、水位、告警，系统正在发生什么。",
+    "icon": "Activity"
+  },
+  {
+    "key": "agent",
+    "name": "Agent 与 Vibe Coding",
+    "en": "AI NATIVE",
+    "desc": "上下文、护栏、轨迹、评测，AI 写代码时冒出来的新黑话。",
+    "icon": "Bot"
+  }
+]
