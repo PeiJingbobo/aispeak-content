@@ -10,7 +10,8 @@ FALLBACK_CATEGORIES = {
     "arch", "stability", "contract", "test", "trace", "boundary",
     "idem", "data", "release", "observe", "agent",
 }
-REQUIRED = ("t", "c", "d", "u")
+# u（使用场景）非必填：允许只写释义；字段存在时原样展示。
+REQUIRED = ("t", "c", "d")
 CATEGORY_FIELDS = ("key", "name", "en", "desc", "icon")
 
 errors = []
